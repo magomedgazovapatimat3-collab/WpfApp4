@@ -7,13 +7,35 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        <Button x:Name="btnCalculate" Content="Вычислить" Margin="202,282,384,86" Click="btnCalculate_Click"/>
-        <Button x:Name="btnExit" Content="Выход" Margin="497,282,41,84" Click="btnExit_Click"/>
+        <Button x:Name="btnCalculate" Content="Вычислить" Margin="212,312,374,56" Click="btnCalculate_Click"/>
+        <Button x:Name="btnExit" Content="Выход" Margin="489,312,49,54" Click="btnExit_Click"/>
         <Button x:Name="btnClear" Content="Очистить" Margin="531,91,10,279" Click="btnClear_Click"/>
-        <TextBlock x:Name="txtResult" TextWrapping="Wrap" Text="TextBlock" Margin="233,46,269,233"/>
-        <TextBox x:Name="txtMatch1" TextWrapping="Wrap" Text="TextBox" Width="120" Margin="35,31,645,279"/>
-        <TextBox x:Name="txtMatch2" TextWrapping="Wrap" Text="TextBox" Width="120" Margin="35,161,645,156"/>
-        <TextBox x:Name="txtMatch3" TextWrapping="Wrap" Text="TextBox" Width="120" Margin="35,283,645,27"/>
+        <TextBlock x:Name="txtResult" TextWrapping="Wrap" Text="Область вывода
+                   " Margin="233,46,269,233" Background="{Binding AllowDrop, ElementName=txtResult}"/>
+        <TextBox x:Name="txtMatch1" TextWrapping="Wrap" Text="Введите положительное число" Margin="17,40,631,289" RenderTransformOrigin="0.5,0.5">
+            <TextBox.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform AngleX="-1.738"/>
+                    <RotateTransform/>
+                    <TranslateTransform X="-1.882"/>
+                </TransformGroup>
+            </TextBox.RenderTransform>
+        </TextBox>
+        <TextBox x:Name="txtMatch2" TextWrapping="Wrap" Text="Введите положительное число" Margin="15,172,633,172"/>
+        <TextBox x:Name="txtMatch3" TextWrapping="Wrap" Text="Введите положительное число" Margin="15,287,633,48"/>
+        <Label Content="Число голов в первом матче (х)" Margin="35,10,501,372"/>
+        <Label Content="Число голов во втором матче (у)" Margin="23,151,508,210" RenderTransformOrigin="0.5,0.5">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform AngleX="-1.407"/>
+                    <RotateTransform/>
+                    <TranslateTransform X="-1.25"/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+        <Label Content="Число голов в третьем матче (z)" Margin="16,241,482,147"/>
 
     </Grid>
 </Window>

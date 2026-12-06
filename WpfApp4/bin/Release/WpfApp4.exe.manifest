@@ -42,14 +42,14 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="WpfApp4.exe" size="10664">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="WpfApp4.exe" size="11176">
       <assemblyIdentity name="WpfApp4" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>nTZTW74peFuo1YzWpZNysVu4Pdcvyo/8Plg7hDHpHAM=</dsig:DigestValue>
+        <dsig:DigestValue>432FQnExLDG2Vpt2Kwm+8Irp1BmfljkQJelOnqEUUhM=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
