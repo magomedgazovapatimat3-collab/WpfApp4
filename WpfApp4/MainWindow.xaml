@@ -7,35 +7,39 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        <Button x:Name="btnCalculate" Content="Вычислить" Margin="212,312,374,56" Click="btnCalculate_Click"/>
-        <Button x:Name="btnExit" Content="Выход" Margin="489,312,49,54" Click="btnExit_Click"/>
-        <Button x:Name="btnClear" Content="Очистить" Margin="531,91,10,279" Click="btnClear_Click"/>
-        <TextBlock x:Name="txtResult" TextWrapping="Wrap" Text="Область вывода
-                   " Margin="233,46,269,233" Background="{Binding AllowDrop, ElementName=txtResult}"/>
-        <TextBox x:Name="txtMatch1" TextWrapping="Wrap" Text="Введите положительное число" Margin="17,40,631,289" RenderTransformOrigin="0.5,0.5">
+        <Button x:Name="btnCalculate" Content="Вычислить" Margin="212,312,374,56" Click="btnCalculate_Click" Background="#FF7DF1D4"/>
+        <Button x:Name="btnExit" Content="Выход" Margin="489,312,49,54" Click="btnExit_Click" Background="#FFD68E4F"/>
+        <Button x:Name="btnClear" Content="Очистить" Margin="541,198,0,172" Click="btnClear_Click" Background="#FF97688A"/>
+        <TextBlock x:Name="txtResult" TextWrapping="Wrap" Text="Область вывода 
+                   " Margin="212,122,290,157" Foreground="Black" Background= "#FFA98383"/>
+        <TextBox x:Name="txtMatch1" TextWrapping="Wrap" Text="Введите положительное число" Margin="35,40,605,289" RenderTransformOrigin="0.5,0.5" SelectionBrush="#FF00FF3D" Background="#FFCFD135">
             <TextBox.RenderTransform>
                 <TransformGroup>
                     <ScaleTransform/>
-                    <SkewTransform AngleX="-1.738"/>
+                    <SkewTransform AngleX="-0.374"/>
                     <RotateTransform/>
-                    <TranslateTransform X="-1.882"/>
+                    <TranslateTransform X="-0.631"/>
                 </TransformGroup>
             </TextBox.RenderTransform>
         </TextBox>
-        <TextBox x:Name="txtMatch2" TextWrapping="Wrap" Text="Введите положительное число" Margin="15,172,633,172"/>
-        <TextBox x:Name="txtMatch3" TextWrapping="Wrap" Text="Введите положительное число" Margin="15,287,633,48"/>
-        <Label Content="Число голов в первом матче (х)" Margin="35,10,501,372"/>
-        <Label Content="Число голов во втором матче (у)" Margin="23,151,508,210" RenderTransformOrigin="0.5,0.5">
+        <TextBox x:Name="txtMatch2" TextWrapping="Wrap" Text="Введите положительное число" Margin="36,172,612,172" Background="#FFA0B1C8"/>
+        <TextBox x:Name="txtMatch3" TextWrapping="Wrap" Text="Введите положительное число" Margin="36,295,612,39" Background="#FF9ECE6B"/>
+        <Label Content="Число голов в первом матче (х)" Margin="10,10,526,372"/>
+        <Label Content="Число голов во втором матче (у)" Margin="5,138,526,223" RenderTransformOrigin="0.5,0.5">
             <Label.RenderTransform>
                 <TransformGroup>
                     <ScaleTransform/>
-                    <SkewTransform AngleX="-1.407"/>
+                    <SkewTransform AngleX="-0.434"/>
                     <RotateTransform/>
-                    <TranslateTransform X="-1.25"/>
+                    <TranslateTransform X="-0.63"/>
                 </TransformGroup>
             </Label.RenderTransform>
         </Label>
-        <Label Content="Число голов в третьем матче (z)" Margin="16,241,482,147"/>
+        <Label Content="Число голов в третьем матче (z)" Margin="10,259,488,129" Foreground="Black"/>
+        <Label Content="Условие прогресса: если z > x, 
+выводится сообщение «Прогресс».&#xD;&#xA;" Margin="212,10,180,372"/>
+        <Label Content="Иначе (если z ≤ x) вычисляется коэффициент K = (x + y) / z" Margin="212,44,149,328"/>
+        <Label Content="Внимание: z не должно быть равно 0!" Margin="212,75,133,312"/>
 
     </Grid>
 </Window>
